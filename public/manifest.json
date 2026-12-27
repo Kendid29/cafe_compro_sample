@@ -1,7 +1,7 @@
 {
   "name": "Senja Coffee",
   "short_name": "Senja",
-  "description": "Where coffee, stories, and memories meet.",
+  "description": "Tempat kopi, cerita, dan kenangan bertemu.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#fff9ef",

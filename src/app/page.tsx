@@ -13,7 +13,7 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <main className="w-full bg-surface min-h-screen">
+      <main id="main-content" className="w-full bg-surface min-h-screen">
         <div className="flex flex-col w-full">
           <Hero />
           <StorySection />
